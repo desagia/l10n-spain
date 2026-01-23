@@ -6,7 +6,7 @@
     "name": "AEAT modelo 303 - OSS",
     "version": "19.0.1.0.0",
     "category": "Accounting",
-    "author": "PESOL, Tecnativa, Odoo Community Association (OCA)",
+    "author": "PESOL, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "depends": ["l10n_es_aeat_mod303", "l10n_eu_oss_oca"],

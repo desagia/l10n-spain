@@ -8,7 +8,7 @@
 {
     "name": "Exportación de fichero bancario Confirming para Banco Sabadell",
     "version": "19.0.1.0.0",
-    "author": "Soluntec, Odoo Community Association (OCA), Tecnativa",
+    "author": "Soluntec, Desagia, Odoo Community Association (OCA), Tecnativa",
     "category": "Accounting & Finance",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",

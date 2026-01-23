@@ -7,7 +7,7 @@
     "summary": "Prorrata de IVA para la localización española",
     "version": "19.0.1.0.0",
     "license": "AGPL-3",
-    "author": "Creu Blanca, Tecnativa, Odoo Community Association (OCA)",
+    "author": "Creu Blanca, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "pre_init_hook": "pre_init_hook",
     "depends": ["l10n_es_aeat"],

@@ -7,7 +7,7 @@
     "name": "AEAT modelo 216",
     "version": "19.0.1.0.0",
     "category": "Localisation/Accounting",
-    "author": "AvanzOSC, Tecnativa, Odoo Community Association (OCA)",
+    "author": "AvanzOSC, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "depends": ["l10n_es_aeat"],

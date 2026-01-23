@@ -32,7 +32,7 @@
     "Tecnativa,"
     "Javi Melendez,"
     "Sygel,"
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "application": False,
     "installable": True,

@@ -7,7 +7,7 @@
     "version": "19.0.1.0.0",
     "development_status": "Mature",
     "category": "Localization/Accounting",
-    "author": "AvanzOSC, RGB Consulting SL, Tecnativa, Odoo Community Association (OCA)",
+    "author": "AvanzOSC, RGB Consulting SL, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "depends": ["l10n_es_aeat"],

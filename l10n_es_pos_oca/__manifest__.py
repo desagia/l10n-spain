@@ -7,7 +7,7 @@
     "Aselcis Consulting, "
     "Acysos S.L., "
     "Alia Technologies, "
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "version": "19.0.1.0.0",

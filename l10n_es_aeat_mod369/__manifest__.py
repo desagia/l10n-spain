@@ -5,7 +5,7 @@
     "name": "AEAT modelo 369",
     "version": "19.0.1.0.0",
     "category": "Accounting",
-    "author": "Studio73, Odoo Community Association (OCA)",
+    "author": "Studio73, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "depends": ["l10n_es_aeat", "l10n_eu_oss_oca"],

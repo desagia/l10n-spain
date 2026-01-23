@@ -5,7 +5,7 @@
     "version": "19.0.1.0.0",
     "category": "Localization/Accounting",
     "author": "Punt Sistemes SLU,"
-    "Odoo Community Association (OCA),"
+    "Desagia, Odoo Community Association (OCA),"
     "Vunkers IT Experts, SLU",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",

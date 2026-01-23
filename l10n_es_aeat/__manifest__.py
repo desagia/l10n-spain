@@ -17,7 +17,7 @@
     "Acysos S.L., "
     "AvanzOSC, "
     "Tecnativa, "
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "website": "https://github.com/OCA/l10n-spain",
     "category": "Accounting & Finance",

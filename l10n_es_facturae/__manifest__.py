@@ -19,7 +19,7 @@
     "Comunitea, "
     "Tecnativa, "
     "Dixmit, "
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "category": "Accounting & Finance",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",

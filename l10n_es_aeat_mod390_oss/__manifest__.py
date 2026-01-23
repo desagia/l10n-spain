@@ -5,7 +5,7 @@
     "name": "AEAT modelo 390 - OSS",
     "version": "19.0.1.0.0",
     "category": "Accounting",
-    "author": "Sygel, Odoo Community Association (OCA)",
+    "author": "Sygel, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",
     "depends": ["l10n_es_aeat_mod390", "l10n_eu_oss_oca"],

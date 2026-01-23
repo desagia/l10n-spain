@@ -5,7 +5,7 @@
 {
     "name": "Plantillas MIS Builder para informes contables españoles",
     "summary": "Plantillas MIS Builder para informes contables españoles",
-    "author": "ForgeFlow, Tecnativa, Odoo Community Association (OCA)",
+    "author": "ForgeFlow, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "category": "Reporting",
     "version": "19.0.1.0.0",

@@ -3,7 +3,7 @@
 
 {
     "name": "AEAT - Comprobación de Calidad de datos identificativos",
-    "author": "Acysos S.L., Odoo Community Association (OCA)",
+    "author": "Acysos S.L., Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "category": "Accounting",
     "version": "19.0.1.0.0",

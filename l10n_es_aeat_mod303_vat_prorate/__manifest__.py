@@ -7,7 +7,7 @@
     "version": "19.0.1.0.0",
     "category": "Accounting",
     "website": "https://github.com/OCA/l10n-spain",
-    "author": "Tecnativa, Odoo Community Association (OCA)",
+    "author": "Tecnativa, Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "depends": ["l10n_es_vat_prorate", "l10n_es_aeat_mod303"],
     "data": [

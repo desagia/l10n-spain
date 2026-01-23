@@ -12,7 +12,7 @@
     "author": "Spanish Localization Team, "
     "ZikZakMedia, "
     "Tecnativa, "
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "category": "Localization",
     "depends": ["base_location_geonames_import"],

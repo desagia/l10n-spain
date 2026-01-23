@@ -12,7 +12,7 @@
     "category": "Intrastat",
     "license": "AGPL-3",
     "summary": "Spanish Intrastat Product Declaration",
-    "author": "FactorLibre,Noviat,Tecnativa,Odoo Community Association (OCA)",
+    "author": "FactorLibre,Noviat,Tecnativa,Desagia, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-spain",
     "depends": ["intrastat_product", "l10n_es_aeat"],
     "conflicts": ["report_intrastat"],

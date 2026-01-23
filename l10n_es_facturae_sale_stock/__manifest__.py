@@ -6,7 +6,7 @@
 {
     "name": "Entregas en Factura-e",
     "version": "19.0.1.0.0",
-    "author": "Creu Blanca, NuoBiT Solutions SL, Odoo Community Association (OCA)",
+    "author": "Creu Blanca, NuoBiT Solutions SL, Desagia, Odoo Community Association (OCA)",
     "category": "Accounting & Finance",
     "website": "https://github.com/OCA/l10n-spain",
     "license": "AGPL-3",

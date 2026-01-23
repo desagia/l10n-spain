@@ -6,7 +6,7 @@
     "version": "19.0.1.0.0",
     "depends": ["l10n_es_aeat_sii_oca"],
     "category": "Accounting & Finance",
-    "author": "FactorLibre, Odoo Community Association (OCA)",
+    "author": "FactorLibre, Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "website": "https://github.com/OCA/l10n-spain",
     "data": ["views/account_move_view.xml"],

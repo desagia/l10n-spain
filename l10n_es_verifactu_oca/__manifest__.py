@@ -14,7 +14,7 @@
     "ForgeFlow,"
     "Tecnativa,"
     "Factor Libre,"
-    "Odoo Community Association (OCA)",
+    "Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "installable": True,
     "depends": ["account_invoice_refund_link", "l10n_es_aeat"],

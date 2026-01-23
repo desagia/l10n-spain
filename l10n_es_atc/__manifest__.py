@@ -4,7 +4,7 @@
     "name": "ATC Menú",
     "summary": "Modulo 'glue' de la AEAT para el menú de la ATC",
     "version": "19.0.1.0.0",
-    "author": "Binhex System Solutions," "Odoo Community Association (OCA)",
+    "author": "Binhex System Solutions," "Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "website": "https://github.com/OCA/l10n-spain",
     "category": "Accounting",

@@ -6,7 +6,7 @@
     "version": "19.0.1.0.0",
     "category": "Accounting & Finance",
     "website": "https://github.com/OCA/l10n-spain",
-    "author": "FactorLibre, Tecnativa, Odoo Community Association (OCA)",
+    "author": "FactorLibre, Tecnativa, Desagia, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "application": False,
     "installable": True,
