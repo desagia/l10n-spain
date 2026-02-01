@@ -82,6 +82,7 @@ Authors
 * Spanish Localization Team
 * ZikZakMedia
 * Tecnativa
+* Desagia
 
 Contributors
 ------------

@@ -66,6 +66,7 @@ Authors
 
 * Spanish Localization Team
 * Tecnativa
+* Desagia
 
 Contributors
 ------------

@@ -67,7 +67,9 @@ class ResPartner(models.Model):
         # Inject the field comercial in _rec_names_search if not exists
         if "comercial" not in self._rec_names_search:
             self._rec_names_search.append("comercial")
-        return super().name_search(name=name, domain=domain, operator=operator, limit=limit)
+        return super().name_search(
+            name=name, domain=domain, operator=operator, limit=limit
+        )
 
     @api.model
     def get_views(self, views, options=None):

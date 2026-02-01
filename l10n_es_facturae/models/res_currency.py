@@ -10,7 +10,8 @@ class ResCurrency(models.Model):
     def get_current_rate(self):
         date = self.env.context.get("date") or fields.Datetime.now()
         company_id = (
-            self.env.context.get("company_id") or self.env["res.users"]._get_company().id
+            self.env.context.get("company_id")
+            or self.env["res.users"]._get_company().id
         )
         rate = self.env["res.currency.rate"].search(
             [
